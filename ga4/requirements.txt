@@ -1,0 +1,4 @@
+mcp>=1.26.0
+google-analytics-data
+google-auth-oauthlib
+google-auth
